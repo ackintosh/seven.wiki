@@ -30,4 +30,5 @@ Welcome to the seven wiki!
 
 ### スタックとは？
 
-データを積み上げる場所.
+- データを積み上げる場所
+- PUSH, POP
